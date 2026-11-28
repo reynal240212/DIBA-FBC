@@ -85,8 +85,8 @@ export function getEscudoUrl(url, equipoNombre) {
   if (norm.includes('PHOTOS') || norm.includes('PHOTO')) return 'images/torneo/escudo-photos-fc.webp';
   if (norm.includes('REDIMIDO')) return 'images/torneo/escudo-redimidos.webp';
   if (norm.includes('CAYENA')) return 'images/torneo/escudo-cayenas-fc.webp';
-  if (norm.includes('AMIGOS')) return 'images/torneo/escudo-amigos-kids.webp';
-  if (norm.includes('FUDAVIS') || norm.includes('FUVADIS')) return 'images/torneo/escudo-fudavis.webp';
+  if (norm.includes('AMIGOS')) return 'images/torneo/escudo-amigos-kids-fc.jpg';
+  if (norm.includes('FUDAVIS') || norm.includes('FUVADIS') || norm.includes('FUVADY')) return 'images/torneo/escudo-fudavis.webp';
 
   if (url && (url.startsWith('/') || url.startsWith('images/'))) {
     return url.startsWith('/') ? url.slice(1) : url;
